@@ -49,19 +49,46 @@ Bij het schetsen hebben we heel veel verschillende keren allemaal schetsen gemaa
 ## Breakdownschetsen
 ### Mobiel
 ### Tablet
-## #Desktop
+### Desktop
 
 ## Wireflow interactie schetsen
 Bij de interactie wil ik dat je kan klikken op de persoon en dat je dan meer informatie over deze persoon krijgt en dan ook naar andere informatie kan gaan
 
 ### wireflow / breakdown schets
 
+# 3. Bouwen 🛠️
+## Mijn aanpak bouwfase
+
+- [x] Fork deze leertaak en clone deze op jouw computer.
+- [x] Open deze leertaak in jouw editor (bijv. Visual Studio Code).
+- [ ] Open de terminal en voer het commando npm install in. Je gebruikt NPM om Express inclusief alle afhankelijkheden te installeren.
+- [ ] Start je server met npm start, en onderzoek wat de code op dit moment doet.
+- [ ] Pas alles aan naar eigen wens.
+
+Materiaal bouwfase
+- [JSON](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON)
+- [EJS - Embedded JavaScript templating](https://ejs.co/)
+- [Control Flow in JavaScript: Loops](https://dev.to/pszponder/control-flow-in-javascript-loops-26bd)
+
+## Mobile-first
+Ik wil in dit project mobile-first maken. Deze wordt full screen op mobiel en krijgt wit-spacing als het device groter is
+
+## Code
+Hier laat ik een paar verschillende codes zien en de keuzes die ik heb gemaakt om dit te programeren.
 
 
+# 4. Testen 🧪
 
 
+# 5. Integreren 📈
+## Gebruiken van branches
+Bij dit project maar ook net zoals de profile-card geen gebruik van branches. Want omdat we allemaal werken in verschillende repo's vind ik dit niet nodig om te gebruiken
 
+## Merge
+Tot nu toe heb ik nog geen gebruik gemaakt van merge requests
 
+## Live zetten op Github
+Hier is de live link naar mijn website [driezie-sprint-7-squad.cyclic.app/](https://driezie-sprint-7-squad.cyclic.app/)
 
 
 # Definition of done (DOD)
@@ -71,3 +98,19 @@ Bij de interactie wil ik dat je kan klikken op de persoon en dat je dan meer inf
 - [ ] Je hebt comments in je Node-code waarmee de code is uitgelegd
 - [ ] Je hebt comments in de EJS bestanden waarmee een loop en/of andere code is uitgelegd
 - [ ] Je hebt in de Readme bij 'Kenmerken' uitgelegd wat Node is, wat Express is en wat EJS doet
+
+# Mijn Werklog 📅
+
+
+
+
+
+
+
+
+
+
+
+
+
+
