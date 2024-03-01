@@ -78,6 +78,7 @@ Hier laat ik een paar verschillende codes zien en de keuzes die ik heb gemaakt o
 
 
 # 4. Testen 🧪
+![IMG_6238](https://github.com/driezie/connect-your-tribe-squad-page/assets/80174866/021b01cd-e4f3-48f9-9a25-5865567759df)
 
 
 # 5. Integreren 📈
