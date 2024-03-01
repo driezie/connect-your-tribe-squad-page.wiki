@@ -130,6 +130,16 @@ Vandaag heb ik de wiki in orde gemaakt.
 
 
 
+- [Dag 1 | Sprint 7 | Datum 12-02-24]()
+- [Dag 2 | Sprint 7 | Datum 13-02-24]()
+- [Dag 3 | Sprint 7 | Datum 14-02-24]()
+- [Dag 4 | Sprint 7 | Datum 15-02-24]()
+- [Dag 5 | Sprint 7 | Datum 16-02-24 (Checkpoint dag)]()
+- [Dag 6 | Sprint 7 | Datum 26-02-24]()
+- [Dag 7 | Sprint 7 | Datum 27-02-24]()
+- [Dag 8 | Sprint 7 | Datum 28-02-24]()
+- [Dag 9 | Sprint 7 | Datum 29-02-24]()
+- [Dag 10 | Sprint 7 | Datum 01-03-24 (Oplevering)]()
 
 
 
