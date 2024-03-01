@@ -105,8 +105,8 @@ Bij deze werklog heb ik een dagelijkse bericht vermeld op welke dag wat ik heb i
 
 ### Quick navigate
 
-- [Dag 1 t/m 5 | Sprint 7 | Datum 12-02-24]()
-- [Dag 6 t/m 10 | Sprint 7 | Datum 26-02-24]()
+- [Dag 1 t/m 5 | Sprint 7 | Datum 12-02-24 t/m 15-02-24]()
+- [Dag 6 t/m 10 | Sprint 7 | Datum 26-02-24 t/m 01-03-24]()
 
 # Logs
 
@@ -129,17 +129,23 @@ Vandaag heb ik de wiki in orde gemaakt.
 
 
 
-
-- [Dag 1 | Sprint 7 | Datum 12-02-24]()
-- [Dag 2 | Sprint 7 | Datum 13-02-24]()
-- [Dag 3 | Sprint 7 | Datum 14-02-24]()
-- [Dag 4 | Sprint 7 | Datum 15-02-24]()
-- [Dag 5 | Sprint 7 | Datum 16-02-24 (Checkpoint dag)]()
 - [Dag 6 | Sprint 7 | Datum 26-02-24]()
+Vandaag heb ik een gebin gemaakt aan een code. Deze heb ik vanaf een ontwerp naar uitwerking gebracht op school. Hier heb ik 3 lijsten gemaakt waar alle klassen in staan met alvast de setup voor het filteren.
+
 - [Dag 7 | Sprint 7 | Datum 27-02-24]()
+Vandaag had ik nog extra stylingen gedaan en had ik nog vragen hoe ik het samenwerken moest doen omdat we allemaal alleen op een repo werkte.
+
 - [Dag 8 | Sprint 7 | Datum 28-02-24]()
+Vandaag hebben we als team alle ideeen samengebracht en deze gaan we op mijn repo tot 1 resultaat bouwen. Hierbij doet Robin het filter opdracht, Remy de sorteren en ik bouw de hele messages systeem bij de detail pagina.
+
+Hier had ik ook nog een complete nieuwe pagina voor gebouwd zodat dit er mooi uit zou zien als je op een persoon klikt.
+
 - [Dag 9 | Sprint 7 | Datum 29-02-24]()
+Vandaag heb ik de functionaliteit gemaakt voor de messages. dit duurde wel eventjes maar uiteindelijk had ik het onder de knie Ik heb door middel van een post request de data gePATCHED naar de api en vervolgens weer opgehaald via de api met een GET request.
+
 - [Dag 10 | Sprint 7 | Datum 01-03-24 (Oplevering)]()
+Vandaag is de oplevering. Hiervoor wil ik nog even mijn wiki in orde maken en de readme duidelijker maken door middel van een uitleg te geven over wat node.js is en alle andere dingen die in deze readme moeten komen.
+
 
 
 
