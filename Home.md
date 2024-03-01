@@ -143,7 +143,7 @@ Hier had ik ook nog een complete nieuwe pagina voor gebouwd zodat dit er mooi ui
 - [Dag 9 | Sprint 7 | Datum 29-02-24]()
 Vandaag heb ik de functionaliteit gemaakt voor de messages. dit duurde wel eventjes maar uiteindelijk had ik het onder de knie Ik heb door middel van een post request de data gePATCHED naar de api en vervolgens weer opgehaald via de api met een GET request.
 
-Wat heb je vandaag allemaal gedaan?
+### wat heb je allemaal gedaan vandaag?
 - [x] Formulier werkent gemaakt met een POST request
 - [x] Messages opgehaald met de GET request.
 - [x] Comments toegevoegd aan alle functionaliteiten
@@ -154,6 +154,7 @@ Wat heb je vandaag allemaal gedaan?
 - [Dag 10 | Sprint 7 | Datum 01-03-24 (Oplevering)]()
 Vandaag is de oplevering. Hiervoor wil ik nog even mijn wiki in orde maken en de readme duidelijker maken door middel van een uitleg te geven over wat node.js is en alle andere dingen die in deze readme moeten komen.
 
+### wat heb je allemaal gedaan vandaag?
 - [x] Oplevering gedaan
 - [ ] alle checkpoints afgekregen
 
