@@ -30,10 +30,10 @@ Met je team bedenk en schets je verschillende ideeën voor een website voor je s
 Voor deze opdracht doorloop je alle fases van de DLC [analyseren](), [ontwerpen](), [bouwen](), [integreren]() en [testen]().
 
 ### Aanpak inrichten ontwikkelomgeving
-- [ ] Lees de instructies van deze leertaak zorgvuldig door.
-- [ ] Onderzoek wat je allemaal kan doen met de [WHOIS API](https://whois.fdnd.nl/).
-- [ ] Bespreek met jouw team wat je aan werk verwacht, en vul een [teamvanvas](https://github.com/fdnd-task/your-tribe-team-canvas) in
-- [ ] Bedenk hoe jullie gaan samenwerken en plan de belangrijke momenten in. Gebruik Github Projectboard om dit te organiseren
+- [x] Lees de instructies van deze leertaak zorgvuldig door.
+- [x] Onderzoek wat je allemaal kan doen met de [WHOIS API](https://whois.fdnd.nl/).
+- [x] Bespreek met jouw team wat je aan werk verwacht, en vul een [teamvanvas](https://github.com/fdnd-task/your-tribe-team-canvas) in
+- [x] Bedenk hoe jullie gaan samenwerken en plan de belangrijke momenten in. Gebruik Github Projectboard om dit te organiseren
 
 
 # 2. Ontwerpen ✏️
@@ -61,9 +61,9 @@ Bij de interactie wil ik dat je kan klikken op de persoon en dat je dan meer inf
 
 - [x] Fork deze leertaak en clone deze op jouw computer.
 - [x] Open deze leertaak in jouw editor (bijv. Visual Studio Code).
-- [ ] Open de terminal en voer het commando npm install in. Je gebruikt NPM om Express inclusief alle afhankelijkheden te installeren.
-- [ ] Start je server met npm start, en onderzoek wat de code op dit moment doet.
-- [ ] Pas alles aan naar eigen wens.
+- [x] Open de terminal en voer het commando npm install in. Je gebruikt NPM om Express inclusief alle afhankelijkheden te installeren.
+- [x] Start je server met npm start, en onderzoek wat de code op dit moment doet.
+- [x] Pas alles aan naar eigen wens.
 
 Materiaal bouwfase
 - [JSON](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON)
@@ -143,8 +143,19 @@ Hier had ik ook nog een complete nieuwe pagina voor gebouwd zodat dit er mooi ui
 - [Dag 9 | Sprint 7 | Datum 29-02-24]()
 Vandaag heb ik de functionaliteit gemaakt voor de messages. dit duurde wel eventjes maar uiteindelijk had ik het onder de knie Ik heb door middel van een post request de data gePATCHED naar de api en vervolgens weer opgehaald via de api met een GET request.
 
+Wat heb je vandaag allemaal gedaan?
+- [x] Formulier werkent gemaakt met een POST request
+- [x] Messages opgehaald met de GET request.
+- [x] Comments toegevoegd aan alle functionaliteiten
+- [x] Mijn team op de hoogte gebracht met wat ik heb gedaan
+- [x] Mijn wiki in orde gebracht
+
+
 - [Dag 10 | Sprint 7 | Datum 01-03-24 (Oplevering)]()
 Vandaag is de oplevering. Hiervoor wil ik nog even mijn wiki in orde maken en de readme duidelijker maken door middel van een uitleg te geven over wat node.js is en alle andere dingen die in deze readme moeten komen.
+
+- [x] Oplevering gedaan
+- [ ] alle checkpoints afgekregen
 
 
 
